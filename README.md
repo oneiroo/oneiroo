@@ -11,7 +11,7 @@
 ### 🔭 Сейчас я:
 - Изучаю основы ООП на языке C#.
 - Автоматизирую задачи на Python.
-- Работаю над консольным калькулятором на C#.
+- Работаю над CrashLab 🚀
 
 ### 📫 Как со мной связаться:
 - **Email:** ultra.kaban1488@gmail.com
@@ -30,6 +30,7 @@ I am a first-year student majoring in Applied Informatics (09.03.03). I'm passio
 ### 🔭 Current Focus:
 - Learning Object-Oriented Programming (OOP) core concepts in C#.
 - Enhancing my problem-solving skills with Python.
+- I’m working on CrashLab 🚀
 
 ### 📫 Connect with me:
 - Email: ultra.kaban1488@gmail.com
